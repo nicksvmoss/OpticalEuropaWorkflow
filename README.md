@@ -55,7 +55,11 @@ Download the *diameter_calculator.py* file. Replace the *file_path* to where you
 
 If the circle seems appropriate, record the diameter and center (x,y). If the circle is inacurrate, adjust the threshold on line 11 (currently set to 50). 
 
-Download the *resize.py* file. Replace the *europa_diameter_px, europa_center_x,* and *europa_center_y* with the information you found in *diameter_calculator.py*.  
+Download the *resize.py* file. Replace the *europa_diameter_px, europa_center_x,* and *europa_center_y* with the information you found in *diameter_calculator.py*. Also, change the total number of pixels you would like Europa's diameter to be.
+
+<img width="719" height="712" alt="image" src="https://github.com/user-attachments/assets/78dcbcdc-9877-47de-913a-db742031aeda" />  
+*Sample output of resize.py*
+
 
 
 
