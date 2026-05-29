@@ -27,7 +27,7 @@ Generate the ephemeris. From the .txt file produced, find the columns labeled `O
 ## Europa Trek
 Navigate to NASA's [Europa Trek](https://trek.nasa.gov/europa/#). Click the globe icon in the bottom left and select 3D Globe. Then click the airplane icon in the bottom right and input the latitude and longitude you recorded. If the longitude is greater than 180, subtract 360 from it before entering.
 
-<img width="17%" alt="image" src="https://github.com/user-attachments/assets/c9a793d4-390d-4e40-be9f-10f5879b1894" />
+<img width="25%" alt="image" src="https://github.com/user-attachments/assets/c9a793d4-390d-4e40-be9f-10f5879b1894" />
 
 *Screenshot illustrating the correct formatting for inputting latitude and longitude*
 
