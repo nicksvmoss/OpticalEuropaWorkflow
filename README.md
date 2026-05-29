@@ -16,7 +16,7 @@ Now, navigate to NASA's [JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/
 4. Time Specification: CAL (Calendar day/time) and UTC, _then input the time you found_
        Use the following format: 2026-01-03 09:05
 6. Table Settings: Select at least the following settings
-<img width="1394" height="523" alt="image" src="https://github.com/user-attachments/assets/08612540-621e-4fb6-af3e-8bdb9a37e445" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/08612540-621e-4fb6-af3e-8bdb9a37e445" />
 
 
 Generate the ephemeris.
@@ -26,7 +26,7 @@ From the .txt file produced, navigate to where it says ObsSub-LON and ObsSub-Lat
 
 ---
 ## Europa Trek
-Navigate to NASA's (Europa Trek)[https://trek.nasa.gov/europa/#v=0.1&x=0&y=0&z=1&p=urn%3Aogc%3Adef%3Acrs%3AIAU2000%3A%3A50200&d=&locale=&b=europa&e=-300.05858815283705%2C-160.6640595030422%2C300.05858815283705%2C160.6640595030422&sfz=&w=].
+Navigate to NASA's (Europa Trek)[https://trek.nasa.gov/europa/#].
 
 Click the globe icon in the bottom left and then select 3D Globe. Then select the airplane icon in the bottom right of the main screen. Input the latitude and longitude. If the longitude is greater than 180 simply subtract 360 from the number and input that.   
 
