@@ -16,7 +16,7 @@ Now, navigate to NASA's [JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/
 4. Time Specification: CAL (Calendar day/time) and UTC, _then input the time you found_
        Use the following format: 2026-01-03 09:05
 6. Table Settings: Select at least the following settings
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/08612540-621e-4fb6-af3e-8bdb9a37e445" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/08612540-621e-4fb6-af3e-8bdb9a37e445" />
 
 
 Generate the ephemeris.
