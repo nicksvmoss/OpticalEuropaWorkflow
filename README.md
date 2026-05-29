@@ -22,6 +22,7 @@ Now, navigate to NASA's [JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/
 Generate the ephemeris.
 
 From the .txt file produced, navigate to where it says ObsSub-LON and ObsSub-Lat and record those two numbers. This is the latitude and longitude of the central point on the objects disk.
+
 <img width="60%" alt="Screenshot 2026-05-28 214708" src="https://github.com/user-attachments/assets/fd73b5cf-05ef-4fc0-9f5f-243e42b242a7" />
 
 ---
