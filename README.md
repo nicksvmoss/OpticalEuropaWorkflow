@@ -22,11 +22,11 @@ Now, navigate to NASA's [JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/
 Generate the ephemeris.
 
 From the .txt file produced, navigate to where it says ObsSub-LON and ObsSub-Lat and record those two numbers. This is the latitude and longitude of the central point on the objects disk.
-<img width="741" height="494" alt="Screenshot 2026-05-28 214708" src="https://github.com/user-attachments/assets/fd73b5cf-05ef-4fc0-9f5f-243e42b242a7" />
+<img width="75" alt="Screenshot 2026-05-28 214708" src="https://github.com/user-attachments/assets/fd73b5cf-05ef-4fc0-9f5f-243e42b242a7" />
 
 ---
 ## Europa Trek
-Navigate to NASA's (Europa Trek)[https://trek.nasa.gov/europa/#].
+Navigate to NASA's [Europa Trek](https://trek.nasa.gov/europa/#).
 
 Click the globe icon in the bottom left and then select 3D Globe. Then select the airplane icon in the bottom right of the main screen. Input the latitude and longitude. If the longitude is greater than 180 simply subtract 360 from the number and input that.   
 
@@ -39,6 +39,7 @@ Click the globe icon in the bottom left and then select 3D Globe. Then select th
 
 
 Next, take a screenshot of the rotated moon. Make sure to include enough background sky around the disk. Save this image to a convenient location.  
+
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/07dbe452-4944-4334-adeb-a0897144f57b" />  
 *Screenshot of Europa Trek depicting an appropriate amount of background sky*  
 
