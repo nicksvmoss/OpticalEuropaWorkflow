@@ -16,13 +16,13 @@ Now, navigate to NASA's [JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/
 4. Time Specification: CAL (Calendar day/time) and UTC, _then input the time you found_
        Use the following format: 2026-01-03 09:05
 6. Table Settings: Select at least the following settings
-<img width="75%" alt="image" src="https://github.com/user-attachments/assets/08612540-621e-4fb6-af3e-8bdb9a37e445" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/08612540-621e-4fb6-af3e-8bdb9a37e445" />
 
 
 Generate the ephemeris.
 
 From the .txt file produced, navigate to where it says ObsSub-LON and ObsSub-Lat and record those two numbers. This is the latitude and longitude of the central point on the objects disk.
-<img width="75%" alt="Screenshot 2026-05-28 214708" src="https://github.com/user-attachments/assets/fd73b5cf-05ef-4fc0-9f5f-243e42b242a7" />
+<img width="60%" alt="Screenshot 2026-05-28 214708" src="https://github.com/user-attachments/assets/fd73b5cf-05ef-4fc0-9f5f-243e42b242a7" />
 
 ---
 ## Europa Trek
@@ -55,9 +55,12 @@ Download the *diameter_calculator.py* file. Replace the *file_path* to where you
 
 If the circle seems appropriate, record the diameter and center (x,y). If the circle is inacurrate, adjust the threshold on line 11 (currently set to 50). 
 
+
+
 Download the *resize.py* file. Replace the *europa_diameter_px, europa_center_x,* and *europa_center_y* with the information you found in *diameter_calculator.py*. Also, change the total number of pixels you would like Europa's diameter to be.
 
-<img width="719" height="712" alt="image" src="https://github.com/user-attachments/assets/78dcbcdc-9877-47de-913a-db742031aeda" />  
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/78dcbcdc-9877-47de-913a-db742031aeda" />  
+
 *Sample output of resize.py*
 
 
