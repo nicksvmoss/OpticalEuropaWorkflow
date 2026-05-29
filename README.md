@@ -30,8 +30,13 @@ Navigate to NASA's (Europa Trek)[https://trek.nasa.gov/europa/#v=0.1&x=0&y=0&z=1
 
 Click the globe icon in the bottom left and then select 3D Globe. Then select the airplane icon in the bottom right of the main screen. Input the latitude and longitude. If the longitude is greater than 180 simply subtract 360 from the number and input that.   
 
-<img width="75%" alt="image" src="https://github.com/user-attachments/assets/c9a793d4-390d-4e40-be9f-10f5879b1894" />  
+
+<img width="25%" alt="image" src="https://github.com/user-attachments/assets/c9a793d4-390d-4e40-be9f-10f5879b1894" />  
+
 *Screenshot illustrating the correct formating for inputing latitude and longitude*
+
+
+
 
 Next, take a screenshot of the rotated moon. Make sure to include enough background sky around the disk. Save this image to a convenient location.  
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/07dbe452-4944-4334-adeb-a0897144f57b" />  
