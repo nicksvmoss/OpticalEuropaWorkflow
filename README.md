@@ -8,7 +8,7 @@
 ## Ephemerides
 First, find the exact time the image(s) was taken. This can be done through the .fits header or an observation log. Also, record the observation location, the name of the telescope should be enough but latitude and longitude may be necessary if the telescope is not in the JPL Horizons catalogue. 
 
-Now, navigate to NASA's [JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/app.html#/). 
+Now, navigate to NASA's [JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/app.html#/) and apply the following settings:  
 
 1. Ephemeris Type: Observation Table
 2. Target Body: Europa (JII) 
