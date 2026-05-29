@@ -40,15 +40,15 @@ Next, take a screenshot of the rotated globe. Make sure to include enough backgr
 ---
 
 ## Alignment
-Download `diameter_calculator.py` and replace `file_path` with the path to your Europa Trek screenshot. Run the program.
+Download `resize.py` and replace `file_path` with the path to your Europa Trek screenshot. Set `TARGET_W` and `TARGET_H` to the width and height of the final image. Set the total pixel diameter you want for Europa's disk. To calculate the appropriate pixel diamter, use the size of the disk in arcseconds found under `Ang-Diam` from the Ephemerides. Divide this by the mas/spaxel resolution of the telescope to find the expected diameter in pixels. Run the program.
 
 <img width="50%" alt="Europa Detection - Press any key to close" src="https://github.com/user-attachments/assets/fbe4dbc7-965f-458e-9d35-6837b8f77072" />
 
 *The green circle marks the disk region that will be used for resizing*
 
-If the circle looks right, record the diameter and center (x, y). If it's inaccurate, adjust the `threshold` variable near the top of the file (currently set to 50).
+If the circle looks right, press the number `1` on the keyboard. If inaccurate, press any other key. To adjust the circle, change the`threshold` variable near the top of the file (currently set to 50).
 
-Download `resize.py` and replace `europa_diameter_px`, `europa_center_x`, and `europa_center_y` with the values from `diameter_calculator.py`. Set the total pixel diameter you want for Europa's disk, then run the program.
+
 
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/78dcbcdc-9877-47de-913a-db742031aeda" />
 
