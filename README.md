@@ -1,4 +1,4 @@
-# OpticalEuropaWorkflow
+<img width="1606" height="416" alt="image" src="https://github.com/user-attachments/assets/0e76b60c-69d7-4269-a4f1-572d587336ff" /># OpticalEuropaWorkflow
 
 ## Outline
 1) Get Ephemerides Information
@@ -8,12 +8,35 @@
 ---
 ## Ephemerides
 First, find the exact time the image(s) was taken. This can be done through the .fits header or an observation log. Also, record the observation location, the name of the telescope should be enough but latitude and longitude may be necessary if the telescope is not in the JPL Horizons catalogue. 
+
 Now, navigate to NASA's [JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/app.html#/). 
 
 1. Ephemeris Type: Observation Table
 2. Target Body: Europa (JII) 
 3. Observer Location: _The location of your telescope_
 4. Time Specification: CAL (Calendar day/time) and UTC, _then input the time you found_
-5. Table Settings: Select at least the following settings
+       Use the following format: 2026-01-03 09:05
+6. Table Settings: Select at least the following settings
 <img width="1394" height="523" alt="image" src="https://github.com/user-attachments/assets/08612540-621e-4fb6-af3e-8bdb9a37e445" />
+
+Generate the ephemeris.
+
+From the .txt file produced, navigate to where it says ObsSub-LON and ObsSub-Lat and record those two numbers. This is the latitude and longitude of the central point on the objects disk.
+<img width="741" height="494" alt="Screenshot 2026-05-28 214708" src="https://github.com/user-attachments/assets/fd73b5cf-05ef-4fc0-9f5f-243e42b242a7" />
+
+---
+## Europa Trek
+Navigate to NASA's (Europa Trek)[https://trek.nasa.gov/europa/#v=0.1&x=0&y=0&z=1&p=urn%3Aogc%3Adef%3Acrs%3AIAU2000%3A%3A50200&d=&locale=&b=europa&e=-300.05858815283705%2C-160.6640595030422%2C300.05858815283705%2C160.6640595030422&sfz=&w=].
+
+Click the globe icon in the bottom left and then select 3D Globe. Then select the airplane icon in the bottom right of the main screen. Input the latitude and longitude. If the longitude is greater than 180 simply subtract 360 from the number and input that. 
+<img width="408" height="139" alt="image" src="https://github.com/user-attachments/assets/c9a793d4-390d-4e40-be9f-10f5879b1894" />
+*Screenshot illustrating the correct formating for inputing latitude and longitude*
+
+Next, take a screenshot of the rotated moon. Make sure to include enough background sky around the disk. Save this image to a convenient location.
+<img width="1206" height="1082" alt="image" src="https://github.com/user-attachments/assets/07dbe452-4944-4334-adeb-a0897144f57b" />
+*Screenshot of Europa Trek depicting an appropriate amount of background sky*
+
+
+
+
 
