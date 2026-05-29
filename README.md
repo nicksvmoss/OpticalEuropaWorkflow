@@ -49,9 +49,15 @@ Next, take a screenshot of the rotated moon. Make sure to include enough backgro
 Download the *diameter_calculator.py* file. Replace the *file_path* to where your Europa Trek screenshot is. Run the program.
 
 <img width="50%" alt="Europa Detection - Press any key to close" src="https://github.com/user-attachments/assets/fbe4dbc7-965f-458e-9d35-6837b8f77072" />  
+
 *Screenshot showing the green circle around the disk that will later be the resized region*
 
+
 If the circle seems appropriate, record the diameter and center (x,y). If the circle is inacurrate, adjust the threshold on line 11 (currently set to 50). 
+
+Download the *resize.py* file. Replace the *europa_diameter_px, europa_center_x,* and *europa_center_y* with the information you found in *diameter_calculator.py*.  
+
+
 
 
 
