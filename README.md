@@ -58,7 +58,7 @@ If the circle seems appropriate, record the diameter and center (x,y). If the ci
 
 
 
-Download the *resize.py* file. Replace the *europa_diameter_px, europa_center_x,* and *europa_center_y* with the information you found in *diameter_calculator.py*. Also, change the total number of pixels you would like Europa's diameter to be.
+Download the *resize.py* file. Replace the *europa_diameter_px, europa_center_x,* and *europa_center_y* with the information you found in *diameter_calculator.py*. Also, change the total number of pixels you would like Europa's diameter to be and then run the program.
 
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/78dcbcdc-9877-47de-913a-db742031aeda" />  
 
