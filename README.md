@@ -26,17 +26,15 @@ From the .txt file produced, navigate to where it says ObsSub-LON and ObsSub-Lat
 
 ---
 ## Europa Trek
-Navigate to NASA's (Europa Trek)[https://trek.nasa.gov/europa/
-
-#v=0.1&x=0&y=0&z=1&p=urn%3Aogc%3Adef%3Acrs%3AIAU2000%3A%3A50200&d=&locale=&b=europa&e=-300.05858815283705%2C-160.6640595030422%2C300.05858815283705%2C160.6640595030422&sfz=&w=].
+Navigate to NASA's (Europa Trek)[https://trek.nasa.gov/europa/#v=0.1&x=0&y=0&z=1&p=urn%3Aogc%3Adef%3Acrs%3AIAU2000%3A%3A50200&d=&locale=&b=europa&e=-300.05858815283705%2C-160.6640595030422%2C300.05858815283705%2C160.6640595030422&sfz=&w=].
 
 Click the globe icon in the bottom left and then select 3D Globe. Then select the airplane icon in the bottom right of the main screen. Input the latitude and longitude. If the longitude is greater than 180 simply subtract 360 from the number and input that.   
 
-<img width="408" height="139" alt="image" src="https://github.com/user-attachments/assets/c9a793d4-390d-4e40-be9f-10f5879b1894" />  
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/c9a793d4-390d-4e40-be9f-10f5879b1894" />  
 *Screenshot illustrating the correct formating for inputing latitude and longitude*
 
 Next, take a screenshot of the rotated moon. Make sure to include enough background sky around the disk. Save this image to a convenient location.  
-<img width="1206" height="1082" alt="image" src="https://github.com/user-attachments/assets/07dbe452-4944-4334-adeb-a0897144f57b" />  
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/07dbe452-4944-4334-adeb-a0897144f57b" />  
 *Screenshot of Europa Trek depicting an appropriate amount of background sky*  
 
 ---
