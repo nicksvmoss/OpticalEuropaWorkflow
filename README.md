@@ -15,8 +15,8 @@ Now navigate to NASA's [JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/a
 4. Time Specification: CAL (Calendar day/time) and UTC, then input the time you found
    Use the following format: `2026-01-03 09:05`
 5. Table Settings: Select at least the following settings
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/bee14715-1c34-4169-acb5-0c9f48d9a988" />
 
-<img width="75%" alt="image" src="https://github.com/user-attachments/assets/08612540-621e-4fb6-af3e-8bdb9a37e445" />
 
 Generate the ephemeris. From the .txt file produced, find the columns labeled `ObsSub-LON` and `ObsSub-LAT` and record those two numbers. This is the latitude and longitude of the central point on the object's disk.
 
