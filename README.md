@@ -40,7 +40,9 @@ Next, take a screenshot of the rotated globe. Make sure to include enough backgr
 ---
 
 ## Alignment
-Download `resize.py` and replace `file_path` with the path to your Europa Trek screenshot. Set `TARGET_W` and `TARGET_H` to the width and height of the final image. Set the total pixel diameter you want for Europa's disk. To calculate the appropriate pixel diamter, use the size of the disk in arcseconds found under `Ang-Diam` from the Ephemerides. Divide this by the mas/spaxel resolution of the telescope to find the expected diameter in pixels. Run the program.
+Download `resize.py` and within the main function: replace `src_file` with the path to your Europa Trek screenshot and the `output_file` with the location of the final png. Set `do_draw_grid` to `1` if you would like to draw the pixel grids or `0` if not. Examples are below with and without the grid. Run the program.
+
+
 
 <img width="50%" alt="Europa Detection - Press any key to close" src="https://github.com/user-attachments/assets/fbe4dbc7-965f-458e-9d35-6837b8f77072" />
 
@@ -50,6 +52,14 @@ If the circle looks right, press the number `1` on the keyboard. If inaccurate, 
 
 
 
-<img width="40%" alt="image" src="https://github.com/user-attachments/assets/78dcbcdc-9877-47de-913a-db742031aeda" />
+<img width="40%" alt="Europa_1_nodraw_HighDef_Crop" src="https://github.com/user-attachments/assets/9f388dd7-f2d2-4cb6-bcd2-a25d0ebc2cd9" />
 
-*Sample output of resize.py*
+<img width="40%" alt="Europa_1_HighDef_Crop" src="https://github.com/user-attachments/assets/6021c2af-def0-4067-a7b6-e5a25628cda3" />
+
+
+*Sample output of resize.py. Left without resized without grid. Right resized with the grid*
+
+## NOTES
+The program automatically uses a final png dimension of 992 x 992 and assumes the cube being compared is 62 x 62 pixels. 
+
+To calculate the appropriate pixel diamter, use the size of the disk in arcseconds found under `Ang-Diam` from the Ephemerides. Divide this by the mas/spaxel resolution of the telescope to find the expected diameter in pixels. If necessary, change the `europa_diam_ratio` to your appropriate pixel diameter divided by the width of the comparison image.
