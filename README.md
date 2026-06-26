@@ -40,24 +40,47 @@ Next, take a screenshot of the rotated globe. Make sure to include enough backgr
 ---
 
 ## Alignment and Resizing
-Download `resize.py` and within the main function: replace `src_file` with the path to your Europa Trek screenshot and the `output_file` with the location of the final png. Set `do_draw_grid` to `1` if you would like to draw the pixel grids or `0` if not. Examples are below with and without the grid. Run the program.
+Download `resize.py`. Within the main function decide whether you would like to use `do_scale` to just scale the optical image or `do_scale_and_compare` to scale an optical image and compare it to a reduced fits cube. 
+
+For either, replace `src_file` with the path to your Europa Trek screenshot and the `output_file` with the location of the final png. Set `output_name` to the name you would like the output file to be. If using `do_scale_and_compare`, set `cube_file` to a reduced *(..._xyln_derot.fits)* file path. 
+
+Set `do_draw_grid` to `1` if you would like to draw the pixel grids or `0` if not. Shown below are examples with and without the grid. Run the program.
 
 
+The source image will display with a green circle around it after you run the program. If the circle looks very close to the edge of the optical image, press the number `1` on the keyboard. If inaccurate, press any other key. To adjust the circle, change the`threshold` variable in the `get_europa_geometry` function (currently set to 50).
 
-<img width="50%" alt="Europa Detection - Press any key to close" src="https://github.com/user-attachments/assets/fbe4dbc7-965f-458e-9d35-6837b8f77072" />
+<img width="40%" alt="Europa Detection - Press any key to close" src="https://github.com/user-attachments/assets/fbe4dbc7-965f-458e-9d35-6837b8f77072" />
 
 *The green circle marks the disk region that will be used for resizing*
 
-If the circle looks right, press the number `1` on the keyboard. If inaccurate, press any other key. To adjust the circle, change the`threshold` variable near the top of the file (currently set to 50).
+The output will then be in the `output_file` location as a *.png*.
+
+## Example Outputs
+
+
+<img width="35%" alt="Europa_1_nodraw_HighDef_Crop" src="https://github.com/user-attachments/assets/9f388dd7-f2d2-4cb6-bcd2-a25d0ebc2cd9" />
+
+<img width="35%" alt="Europa_1_HighDef_Crop" src="https://github.com/user-attachments/assets/6021c2af-def0-4067-a7b6-e5a25628cda3" />
+
+
+*Sample output of resize.py. do_scale, left with do_grid=0 and right with do_grid=1*
 
 
 
-<img width="40%" alt="Europa_1_nodraw_HighDef_Crop" src="https://github.com/user-attachments/assets/9f388dd7-f2d2-4cb6-bcd2-a25d0ebc2cd9" />
-
-<img width="40%" alt="Europa_1_HighDef_Crop" src="https://github.com/user-attachments/assets/6021c2af-def0-4067-a7b6-e5a25628cda3" />
 
 
-*Sample output of resize.py. Left without resized without grid. Right resized with the grid*
+<img width="70%" alt="Europa_1_comparison" src="https://github.com/user-attachments/assets/8aad9207-4bd2-413b-a28e-8761911b53f8" />
+
+
+*Sample output of resize.py. do_scale_and_comparison with do_grid set to 1.*
+
+
+
+<img width="70%" alt="Europa_1_comparison" src="https://github.com/user-attachments/assets/1fbc4af6-07ae-4b81-95b0-4961d66ff9e8" />
+
+*Sample output of resize.py. do_scale_and_comparison with do_grid set to 0.*
+
+
 
 ## NOTES
 The program automatically uses a final png dimension of 992 x 992 and assumes the cube being compared is 62 x 62 pixels. 
