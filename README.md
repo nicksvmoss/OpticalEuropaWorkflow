@@ -39,7 +39,7 @@ Next, take a screenshot of the rotated globe. Make sure to include enough backgr
 
 ---
 
-## Alignment
+## Alignment and Resizing
 Download `resize.py` and within the main function: replace `src_file` with the path to your Europa Trek screenshot and the `output_file` with the location of the final png. Set `do_draw_grid` to `1` if you would like to draw the pixel grids or `0` if not. Examples are below with and without the grid. Run the program.
 
 
