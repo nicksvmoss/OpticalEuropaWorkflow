@@ -8,11 +8,13 @@ import os
 def main():
     src_file = r'D:\Europa_1_Optical.png'
     cube_file = r'D:\Europa_1_Data\Europa_xyln_derot.fits' 
+    #77, 358, 62, 62 - 3um absorption at slice 011 2.9 to 3.1 average 008 to 012 of reg cube
+    # so slice 3 for 3um absorption or slices 0 to 4
     output_name = "Europa_1_comparison.png"
     output_path = os.path.join(r'D:\testing', output_name)
 
 
-    do_draw_grid = 0
+    do_draw_grid = 1
 
 
     diam, x, y = get_europa_geometry(src_file)
@@ -57,10 +59,10 @@ def do_scale(src_file, output_path, e_diam_px, e_cent_x, e_cent_y, do_draw_grid)
     # Safely crop and paste
     src_crop = img_scaled.crop((max(0, left), max(0, top), min(new_w, right), min(new_h, bottom)))
     img_cropped.paste(src_crop, (paste_x, paste_y))
+    draw = ImageDraw.Draw(img_cropped)
 
     # Grid drawing
     if do_draw_grid:
-        draw = ImageDraw.Draw(img_cropped)
         grid_cells = 62
         step = high_def_square / grid_cells
 
@@ -70,6 +72,17 @@ def do_scale(src_file, output_path, e_diam_px, e_cent_x, e_cent_y, do_draw_grid)
             draw.line([(xy_pos, 0), (xy_pos, high_def_square)], fill=(180, 50, 50), width=1)
             # Horizontal line
             draw.line([(0, xy_pos), (high_def_square, xy_pos)], fill=(180, 50, 50), width=1)
+
+    # title
+    try:
+        font = ImageFont.truetype("arial.ttf",60)
+    except IOError:
+        font = ImageFont.load_default()
+    title = "Europa -- Optical"
+    text_bbox = draw.textbbox((0,0), title, font=font)
+    text_width = text_bbox[2] - text_bbox[0]
+    x_centered = ((high_def_square)-text_width)/2
+    draw.text((x_centered, 20), title, fill=(255,255,255), font=font)
 
     # Step 5 -- Save directly to disk, bypassing the window manager entirely
     img_cropped.save(output_path)
@@ -170,6 +183,18 @@ def do_scale_and_comparison(src_file, output_path, cube_file, e_diam_px, e_cent_
     draw = ImageDraw.Draw(combined_img)
     bbox = [center_x - radius, center_y - radius, center_x + radius, center_y + radius]
     draw.ellipse(bbox, outline = (0,255,0), width=3)
+
+    # titles
+    try:
+        font = ImageFont.truetype("arial.ttf",60)
+    except IOError:
+        font = ImageFont.load_default()
+    title = "Europa -- Optical vs 2.9 to 3.1um Comparison"
+    text_bbox = draw.textbbox((0,0), title, font=font)
+    text_width = text_bbox[2] - text_bbox[0]
+    x_centered = ((high_def_square*2)-text_width)/2
+    draw.text((x_centered, 20), title, fill=(255,255,255), font=font)
+
 
     combined_img.save(output_path)
     print(f"Saved comparison to disk: {output_path}")
