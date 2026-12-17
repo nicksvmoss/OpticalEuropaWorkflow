@@ -58,24 +58,6 @@ The output will then be in the `output_file` location as a *.png*.
 ## Example Outputs
 
 
-<img width="35%" alt="Europa_1_nodraw_HighDef_Crop" src="https://github.com/user-attachments/assets/9f388dd7-f2d2-4cb6-bcd2-a25d0ebc2cd9" />
-
-<img width="35%" alt="Europa_1_HighDef_Crop" src="https://github.com/user-attachments/assets/6021c2af-def0-4067-a7b6-e5a25628cda3" />
-
-
-*Sample output of resize.py. do_scale, left with do_grid=0 and right with do_grid=1*
-
-
-
-
-
-<img width="70%" alt="Europa_1_comparison" src="https://github.com/user-attachments/assets/8aad9207-4bd2-413b-a28e-8761911b53f8" />
-
-
-*Sample output of resize.py. do_scale_and_comparison with do_grid set to 1.*
-
-
-
 <img width="70%" alt="Europa_1_comparison" src="https://github.com/user-attachments/assets/1fbc4af6-07ae-4b81-95b0-4961d66ff9e8" />
 
 *Sample output of resize.py. do_scale_and_comparison with do_grid set to 0.*
